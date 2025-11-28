@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KL University – CSE Department</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* Pretty background */
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 50%, #7fd1ff 100%);
+      min-height: 100vh;
+      color: #222;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 40px 10px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(8px);
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+      max-width: 900px;
+      width: 100%;
+      padding: 32px 28px 36px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 0.03em;
+      color: #2b3a67;
+    }
+
+    .header p {
+      margin: 6px 0 0;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .dept-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin: 18px 0 8px;
+      color: #304269;
+      border-left: 4px solid #ff7eb3;
+      padding-left: 8px;
+    }
+
+    .box {
+      background: #f7f8ff;
+      border-radius: 14px;
+      padding: 14px 16px;
+      border: 1px solid rgba(48, 66, 105, 0.08);
+    }
+
+    .box h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: #304269;
+    }
+
+    .box p,
+    .box li {
+      font-size: 0.93rem;
+      line-height: 1.4;
+      color: #444;
+    }
+
+    ul {
+      padding-left: 18px;
+      margin: 6px 0 0;
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 0.9rem;
+      text-align: center;
+      color: #555;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 126, 179, 0.15);
+      color: #b83280;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 24px 18px 28px;
+      }
+      .header h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="tag">Static Site Generation</div>
+      <h1>KL University – Department Info</h1>
+      <p>Sample departmental information page generated using Static Site Generation (SSG).</p>
+    </div>
+
+    <h2 class="section-title">Department Details</h2>
+    <div class="dept-grid">
+      <div class="box">
+        <h3>Computer Science & Engineering</h3>
+        <p>
+          The CSE department focuses on high‑quality teaching and research in areas like web
+          technologies, AI, data science, and cloud computing.
+        </p>
+        <ul>
+          <li>Programs: B.Tech, M.Tech, Ph.D.</li>
+          <li>Accredited curriculum and industry-focused labs.</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3>Key Highlights</h3>
+        <ul>
+          <li>Outcome-based education and project‑centric learning.</li>
+          <li>Strong industry collaborations and internships.</li>
+          <li>Workshops, hackathons, and technical clubs.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="section-title">Faculty</h2>
+    <div class="dept-grid">
+      <div class="box">
+        <h3>Faculty Names</h3>
+        <ul>
+          <li>Dr. A. Example – Professor & HoD</li>
+          <li>Dr. B. Example – Associate Professor</li>
+          <li>Ms. C. Example – Assistant Professor</li>
+          <li>Mr. D. Example – Assistant Professor</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h3>Areas of Expertise</h3>
+        <ul>
+          <li>Web development and front‑end frameworks.</li>
+          <li>Machine learning and data analytics.</li>
+          <li>Networks, security, and cloud computing.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="section-title">Contact Info</h2>
+    <div class="dept-grid">
+      <div class="box">
+        <h3>Department Office</h3>
+        <p>
+          KL University, CSE Department<br>
+          Green Fields, Vaddeswaram, Andhra Pradesh, India
+        </p>
+        <p>Email: cse@kluniversity.in<br>
+           Phone: +91-0000-000000
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Office Hours</h3>
+        <ul>
+          <li>Monday – Friday: 9:00 AM – 5:00 PM</li>
+          <li>Saturday: 9:00 AM – 1:00 PM</li>
+          <li>Closed on university holidays.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2025 KL University – Department Info Page
+    </div>
+  </div>
+</body>
+</html>
